@@ -11,3 +11,4 @@ __pycache__/
 artifacts/
 recordings/
 *.mp4
+*_evidence_run*.json
